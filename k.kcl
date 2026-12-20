@@ -1,6 +1,6 @@
 package {
     name = "device_usb"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1122 K 通用串行总线 (系统互操作 / 设备接口)"

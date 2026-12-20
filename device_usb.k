@@ -1,7 +1,7 @@
 namespace device_usb;
 
 import std;
-import .internal.core;
+import .internal.device_usb_core;
 
 struct UsbBus {
     ports:    i64    = 3,
@@ -21,7 +21,7 @@ fn usb_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn enumerate_devices(bus: const UsbBus&, want_class: i64) -> EnumResult {
-    if !core::class_valid(want_class) {
+    if !device_usb_core::class_valid(want_class) {
         return EnumResult { ok: false, rc: 1, matched: 0 };
     }
     var cnt: i64 = 0;

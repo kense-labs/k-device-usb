@@ -1,4 +1,4 @@
-namespace core;
+namespace device_usb_core;
 
 import std;
 
