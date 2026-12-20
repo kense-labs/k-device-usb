@@ -1,0 +1,8 @@
+{
+  "scope": "USB 通用串行总线设备枚举器，按类码与在线状态过滤已连接设备，忽略已热拔出句柄。",
+  "domain": "3 个端口连接状态、USB 设备类码筛选共 36 组总线枚举校验。",
+  "mutant": [
+    "        if bus.attached[i] == 1 && (want_class == 0 || bus.classes[i] == want_class) {",
+    "        if want_class == 0 || bus.classes[i] == want_class {"
+  ]
+}
