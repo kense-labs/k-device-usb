@@ -1,6 +1,6 @@
 # k-device-usb
 
-K1122 · 通用串行总线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1122 · 通用串行总线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 USB 通用串行总线设备枚举器，按类码与在线状态过滤已连接设备，忽略已热拔出句柄。
 
@@ -11,7 +11,7 @@ USB 通用串行总线设备枚举器，按类码与在线状态过滤已连接�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_usb;`：
 
 ```sh
-k add kense-labs/k-device-usb --version "^0.1.0"
+k add kense-labs/k-device-usb --version "^0.1.1"
 k lock
 k audit
 ```
